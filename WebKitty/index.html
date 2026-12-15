@@ -53,7 +53,7 @@
         if (isThisPS4 && goToHttps && !isLocalServer && isCurrentHTTPS) {
             if (confirm("You are currently using HTTPS, which prevents loading payloads through a local bin/elf loader servers, switch to http instead? (recommended)")) {
                 window.abortLoading = true;
-                window.location.href = "http://webkitty.arabpixel.net";
+                window.location.href = "https://https://bisan-games.github.io/WebKitty/index.html";
             } else {
                 localStorage.setItem("dontHTTPS", "1");
             }
@@ -469,31 +469,10 @@
             <h3 class="text-l font-bold mt-4 mb-2" id="creditsHeader">Credits</h3>
             <div class="flex flex-wrap justify-around text-sm text-white/70 mb-2">
                 <p>abc</p>
-                <p>sleirsgoevy</p>
-                <p>TheFlow</p>
-                <p>Flatz</p>
-                <p>Al Azif</p>
+                <p>3loba Ali Alsudani</p>
+                <p>علي السوداني</p>
+                <p>Bisan Games</p>
             </div>
-            <div class="flex flex-wrap justify-around text-sm text-white/70 mt-2">
-                <p>Nathan Fargo</p>
-                <p>ufm42</p>
-                <p>Egycnq</p>
-                <p>Fire30</p>
-            </div>
-            <div class="flex flex-wrap justify-around text-sm text-white/70 mt-2">
-                <p>Jordy</p>
-                <p>Sonic-Iso</p>
-                <p>Feyzee61</p>
-                <p>Raw Game</p>
-                <p>m0zz</p>
-            </div>
-            <div class="flex flex-wrap justify-around text-sm text-white/70 mt-2">
-                <p>ArabPixel</p>
-                <p>Dr.Yenyen</p>
-                <p>Teligin174</p>
-                <p>Payloads' devs</p>
-            </div>
-
             <button onclick="aboutPopup()"
                 class="mt-6 w-full bg-blue-600 hover:bg-blue-700 p-3 rounded font-semibold transition-colors"
                 id="close-about">Close</button>
