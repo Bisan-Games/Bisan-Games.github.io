@@ -6,6 +6,7 @@ CACHE MANIFEST
 index.html
 load.html
 img.jpg
+style.css
 load.html?payload=hen
 load.html?payload=hen&log=1
 load.html?payload=goldhen
